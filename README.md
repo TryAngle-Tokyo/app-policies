@@ -19,6 +19,7 @@
 | --- | --- | --- |
 | BubbleZero | [bubblezero/index.html](./bubblezero/index.html) | [プライバシーポリシー](https://tryangle-tokyo.github.io/app-policies/bubblezero/) |
 | カードのおかたづけ！（CardSorting） | [cardsorting/index.html](./cardsorting/index.html) | [プライバシーポリシー](https://tryangle-tokyo.github.io/app-policies/cardsorting/) |
+| パムドラ（Palm Drive） | [palmdrive/index.html](./palmdrive/index.html) | [プライバシーポリシー](https://tryangle-tokyo.github.io/app-policies/palmdrive/) |
 
 BubbleZeroは公開元へpush済みです。CardSortingも公開元への反映後、公開URLの閲覧を確認します。
 
@@ -40,7 +41,9 @@ app-policies/
 │   └── index.html
 ├── bubblezero/
 │   └── index.html
-└── cardsorting/
+├── cardsorting/
+│   └── index.html
+└── palmdrive/
     └── index.html
 ```
 
